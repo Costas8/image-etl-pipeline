@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env/
+.venv/
+*.swp
+
+# VSCode
+.vscode/
+
+# Output folders
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db

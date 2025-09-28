@@ -1,13 +1,19 @@
 import os
 
-# MongoDB settings
+# ======================
+# MongoDB Configuration
+# ======================
 MONGO_URI = "mongodb://localhost:27017/"
 MONGO_DB = "image_etl"
 MONGO_COLLECTION = "objects"
 
-# Paths
-IMAGE_DIR = os.path.join(os.getcwd(), "images")
-OUTPUT_DIR = os.path.join(os.getcwd(), "outputs")
+# ======================
+# File Paths
+# ======================
+BASE_DIR = os.getcwd()
+OUTPUT_DIR = os.path.join(BASE_DIR, "outputs")
 
-# YOLO model
-YOLO_MODEL = "yolov8n.pt"  # You can change to yolov8s.pt or custom model
+# ======================
+# YOLO Model Configuration
+# ======================
+YOLO_MODEL = "yolov8n.pt"  # Change to yolov8s.pt or custom model if needed

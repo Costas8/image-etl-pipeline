@@ -8,7 +8,12 @@ db = client[MONGO_DB]
 collection = db[MONGO_COLLECTION]
 
 def save_object_record(record: dict):
-    """Insert a document into MongoDB with timestamp."""
+    """
+    Inserts an object detection record into MongoDB with timestamp.
+    
+    Parameters:
+        record (dict): Object data containing image_name, label, confidence, bbox, roi
+    """
     record["timestamp"] = datetime.datetime.utcnow()
     collection.insert_one(record)
-    print("[DB] Object saved:", record)
+    print(f"[DB] Object saved: {record}")
